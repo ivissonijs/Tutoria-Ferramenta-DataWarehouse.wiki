@@ -23,3 +23,6 @@ Tabela pagamento
 Tabela transacao
 
 ![figura 11](https://github.com/ivissonijs/Tutoria-Ferramenta-DataWarehouse/blob/master/11.png)
+
+### Logo após é somente criar as tabelas dimensões e fato da modelagem citada no inicio deste post, e alimenta-las com as informações vindas do banco relacional.
+### Sendo as Ferramentas principais usadas o SQL Power e PgAdmin com Banco de Dados PostgreSQL.
