@@ -15,3 +15,12 @@ Lembrando que é necessário ter o java instalado em sua máquina para seguir co
 ### A instalação é bastante simples, basta dá next e aceitar o termo, continuando até finalizar.
 
 ![figura 04](https://github.com/ivissonijs/Tutoria-Ferramenta-DataWarehouse/blob/master/04.png)
+
+### Pronto! agora já podemos modelar nosso DW, a outra ferramenta que usaremos é o PgAdmin e banco de dados PostgreSql.
+[Clique aqui para baixar o PgAdmin](https://www.pgadmin.org/download/)
+
+### O PgAdmin também pode ser instalado em diversos sistemas operacionais, basta escolher e baixar.
+
+![Figura 05](https://github.com/ivissonijs/Tutoria-Ferramenta-DataWarehouse/blob/master/05.png)
+
+### O processo para instalação do pgAdmin no windows é bastante simples e semelhante ao SQL Power.
